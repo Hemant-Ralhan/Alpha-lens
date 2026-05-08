@@ -1,0 +1,19 @@
+# Credentials — never commit these
+credentials.env
+*.env
+
+# Dashboard outputs (generated files)
+dashboard_*.html
+holdings_snapshot.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

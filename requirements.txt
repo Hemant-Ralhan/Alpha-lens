@@ -1,0 +1,5 @@
+growwapi
+pyotp
+yfinance
+pandas
+python-dotenv
